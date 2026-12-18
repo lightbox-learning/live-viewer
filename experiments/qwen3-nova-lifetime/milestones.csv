@@ -1,0 +1,11 @@
+seed,policy,light_after_step,floor_after_step,full_gravity_after_step
+42,qwen,99,128,132
+42,nova,33,237,241
+143,qwen,125,152,156
+143,nova,34,78,201
+244,qwen,80,126,130
+244,nova,33,218,262
+345,qwen,99,151,155
+345,nova,50,157,161
+446,qwen,69,99,103
+446,nova,41,174,178
