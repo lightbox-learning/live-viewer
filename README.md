@@ -31,3 +31,31 @@ python light_box_live_viewer.py --steps 3000 --seed 7 --interval 15
 
 ## Related Repository
 * **Foundational Paper & 5-Seed Benchmark:** [`lightbox-learning/core`](https://github.com/lightbox-learning/core)
+
+## Headless experiments
+
+Run the optional four-condition experiment and save a CSV:
+
+    python four_condition_runner.py --output nova-factorial.csv
+
+The default run uses 11 seeds, 10,000 steps, and a learning rate of 0.08.
+For a short run, use:
+
+    python four_condition_runner.py --seeds 42 --steps 250
+
+The runner compares full and delayed sensory access at fixed and ramped
+gravity. Each seed shares initial weights and uniformly sampled actions
+across four new learners. Fixed schedules replace error-triggered
+graduation for this experiment. Delayed sensors reveal light and offset
+at step 34. Ramped gravity rises from 0 to 1g over steps 238 through 242.
+The CSV reports frozen blind-angle, stationary 1g, and moving 1g prediction
+errors at each available checkpoint. See [issue #1](https://github.com/lightbox-learning/live-viewer/issues/1)
+for the protocol and released comparison.
+
+Run the deterministic check with:
+
+    python replay_check.py
+
+The check runs the seed-42 viewer learning loop twice and compares four
+reference checkpoints and all six transitions. Both scripts reuse the
+viewer's environment and learner and use its existing dependencies.
