@@ -19,6 +19,19 @@ PYTHONPATH=. python experiments/curiosity-growth/model_growth_experiment.py \
 python experiments/curiosity-growth/analyze_paired_results.py \
   experiments/curiosity-growth/results/per_seed.csv \
   experiments/curiosity-growth/results/paired_contrasts.json
+
+PYTHONPATH=. python experiments/curiosity-growth/matched_exploration.py \
+  --mode tune --steps 1500 --eval-episodes 3 --eval-steps 200 \
+  --output-dir experiments/curiosity-growth/matched_exploration/validation
+
+PYTHONPATH=. python experiments/curiosity-growth/matched_exploration.py \
+  --mode run \
+  --tuning-json experiments/curiosity-growth/matched_exploration/validation/validation.json \
+  --output-dir experiments/curiosity-growth/matched_exploration/results
+
+python experiments/curiosity-growth/analyze_matched_exploration.py \
+  experiments/curiosity-growth/matched_exploration/results/per_seed.csv \
+  experiments/curiosity-growth/matched_exploration/results/paired_contrasts.json
 ```
 
 The committed CSV and JSON files are the outputs from the run documented below. Commands overwrite output files of the same names, so select a different output directory to preserve them.
@@ -27,7 +40,7 @@ The committed CSV and JSON files are the outputs from the run documented below. 
 
 The experiment varies forward-model capacity (the repository's linear learner, a 16-unit MLP, or a 64-unit MLP), environment dynamics (the original environment or a randomized/noisy nonlinear variant), learning schedule (staged or ungated), and action/reward policy (curiosity plus goal progress, goal progress alone, or uniform-random actions). The nonlinear environment randomizes target position, action gain, and friction gain at rollout boundaries, adds observation noise, and includes nonlinear actuator-ground coupling.
 
-The policy is a linear softmax actor trained with episodic REINFORCE over 25 discrete torque/push actions. Its optimizer is an experiment choice: the paper describes an intrinsic prediction-error reward, but does not specify this optimizer, the goal-progress reward, or reward scaling. The full reward here is `eta * sum(prediction_error**2) + beta * goal_progress`; goal-only sets the curiosity coefficient to zero. Goal progress is the distance decrease plus a one-time hit bonus and is gated until target visibility. The actor uses entropy weight 0.01 and discount 0.99.
+The policy is a linear softmax actor trained with episodic REINFORCE over 25 discrete torque/push actions. Its optimizer is an experiment choice: the paper describes an intrinsic prediction-error reward, but does not specify this optimizer, the goal-progress reward, or reward scaling. The full reward here is `eta * sum(prediction_error**2) + beta * goal_progress`; goal-only sets the curiosity coefficient to zero. Goal progress is the distance decrease plus a bonus when moving into the hit radius from outside, and is gated until target visibility. Re-entering the radius can earn the bonus again. The actor uses entropy weight 0.01 and discount 0.99.
 
 The forward-model learning rates were selected using separate validation seeds 900–903, then held fixed. The REINFORCE settings were selected using validation seeds 910–913 from `eta`, `beta` in `{0.5, 1, 2}` and actor learning rate in `{2, 5, 10}`. The selection target was the MLP-64 in nonlinear dynamics; the rule maximized mean target success across staged/ungated regimes and default/held-out targets, then minimized mean closest distance. The selected settings were `eta=0.5`, `beta=1.0`, and actor learning rate `10`. The held-out study uses seeds 0–19. Do not interpret the validation sweep as an independent performance estimate.
 
@@ -45,3 +58,7 @@ Across the 240 condition/seed rows for each policy, mean default-target success 
 - Hyperparameter selection targets one model/environment combination and observed validation success is modest.
 - Twenty training seeds remain a small sample; the many condition-wise contrasts are exploratory.
 - Results do not establish that the concept scales to general AI, physical robots, or real-world environments.
+
+## Matched-exploration follow-up
+
+[`matched_exploration/README.md`](matched_exploration/README.md) specifies a focused follow-up that separately tunes curiosity-plus-goal and goal-only policies while giving both the same 20% uniform-action mixture. It records action entropy and state coverage because equal random-action injection does not guarantee equal total exploration. The 40-seed test run and paired contrasts are in `matched_exploration/results/`.
