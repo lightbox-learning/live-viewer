@@ -31,3 +31,6 @@ python light_box_live_viewer.py --steps 3000 --seed 7 --interval 15
 
 ## Related Repository
 * **Foundational Paper & 5-Seed Benchmark:** [`lightbox-learning/core`](https://github.com/lightbox-learning/core)
+
+## Experiments
+* **Curiosity and model growth study:** [`experiments/curiosity-growth`](experiments/curiosity-growth/README.md) contains a reproducible, exploratory comparison of forward-model capacity, curiosity rewards, and staged training.
