@@ -170,16 +170,16 @@ class TaskEnvironment:
 class ForwardModel:
     """Residual one-hidden-layer MLP trained online on observation transitions."""
 
-    def __init__(self, seed):
+    def __init__(self, seed, hidden_size=HIDDEN_SIZE):
         rng = np.random.default_rng(seed)
         self.learning_rate = MODEL_LEARNING_RATE
         input_size = OBSERVATION_SIZE + 2
         self.w_skip = rng.normal(0.0, 0.08, size=(OBSERVATION_SIZE, input_size))
         self.b_skip = np.zeros(OBSERVATION_SIZE)
-        self.w1 = rng.normal(0.0, 0.20, size=(HIDDEN_SIZE, input_size))
-        self.b1 = np.zeros(HIDDEN_SIZE)
+        self.w1 = rng.normal(0.0, 0.20, size=(hidden_size, input_size))
+        self.b1 = np.zeros(hidden_size)
         self.w2 = rng.normal(
-            0.0, 0.01 / np.sqrt(HIDDEN_SIZE), size=(OBSERVATION_SIZE, HIDDEN_SIZE)
+            0.0, 0.01 / np.sqrt(hidden_size), size=(OBSERVATION_SIZE, hidden_size)
         )
         self.b2 = np.zeros(OBSERVATION_SIZE)
 
@@ -380,20 +380,22 @@ def entropy(counts):
     return float(-np.sum(positive * np.log(positive)))
 
 
-def make_agent(seed, policy, settings):
+def make_agent(seed, policy, settings, model_hidden_size=HIDDEN_SIZE):
     actor = (
         None
         if policy == "random"
         else SoftmaxActor(seed + 100_000, settings["actor_learning_rate"])
     )
-    model = ForwardModel(seed + 200_000)
+    model = ForwardModel(seed + 200_000, hidden_size=model_hidden_size)
     return actor, model
 
 
-def pretrain_agent(seed, source_tasks, policy, settings, episodes):
+def pretrain_agent(
+    seed, source_tasks, policy, settings, episodes, model_hidden_size=HIDDEN_SIZE
+):
     env = TaskEnvironment(seed + 10_000)
     task_rng = np.random.default_rng(seed + 20_000)
-    actor, model = make_agent(seed, policy, settings)
+    actor, model = make_agent(seed, policy, settings, model_hidden_size)
     metrics = []
     for episode in range(episodes):
         task_family = source_tasks[int(task_rng.integers(len(source_tasks)))]

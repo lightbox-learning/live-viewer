@@ -15,6 +15,8 @@ The curiosity policy uses `eta * mean((predicted_observation - next_observation)
 
 This is a deliberately small, hand-designed battery. It probes whether the method transfers across these task and dynamics shifts; a positive result would still not demonstrate general intelligence.
 
+The related [`model-scaling/README.md`](model-scaling/README.md) follow-up varies forward-model width and source-task interaction budget on the same held-out task families. It keeps the linear actor fixed, so it tests predictor capacity rather than scaling the whole agent.
+
 ## Run
 
 From the repository root:
