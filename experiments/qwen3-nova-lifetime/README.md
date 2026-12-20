@@ -26,3 +26,8 @@ The learned coefficient on prior angle was 0.999994 with Qwen selecting actions 
 - Both trajectories, errors, and transitions were recomputed from the saved actions. All 2,500 Nova positions, rolling errors, and gravity values matched the independent seed-42 reference within floating-point tolerance.
 
 The pull request attachment contains the replay scripts, saved decisions, and per-step curves. Extract the ZIP and run python verify_report.py seed42-full to verify without model inference. The original viewer and its dependencies are unchanged.
+
+## Five-seed follow-ups
+
+- [Adaptive phase timing](five-seed-results.md)
+- [Fixed phase timing and comparison](fixed-schedule/README.md)

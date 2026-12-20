@@ -1,0 +1,9 @@
+# Verification against the saved Nova baseline and adaptive runs
+
+- Seed 42 matches the saved Nova baseline for all 2,500 steps. During the first 33 steps, 3/33 Qwen requests and 28/33 action choices matched the adaptive log exactly. The first selection difference was at step 3, on an identical request.
+- Seed 143 matches the saved Nova baseline for all 2,500 steps. During the first 33 steps, 1/33 Qwen requests and 26/33 action choices matched the adaptive log exactly. The first selection difference was at step 1, on an identical request.
+- Seed 244 matches the saved Nova baseline for all 2,500 steps. During the first 33 steps, 11/33 Qwen requests and 26/33 action choices matched the adaptive log exactly. The first selection difference was at step 11, on an identical request.
+- Seed 345 matches the saved Nova baseline for all 2,500 steps. During the first 33 steps, 15/33 Qwen requests and 31/33 action choices matched the adaptive log exactly. The first selection difference was at step 15, on an identical request.
+- Seed 446 matches the saved Nova baseline for all 2,500 steps. During the first 33 steps, 19/33 Qwen requests and 30/33 action choices matched the adaptive log exactly. The first selection difference was at step 19, on an identical request.
+
+The fixed schedule starts affecting observations on interaction 34. The first selection differences precede the schedule intervention and occur on identical requests. The adaptive experiments used one or four server slots, and this run used five. The source of the selection differences is unresolved. Model inference resumed after local restarts using saved decisions, with the first 1,670 decisions per seed retained in the final traces. The fixed Qwen versus Nova comparison holds phase timing constant, while changes relative to the historical adaptive runs cannot be attributed to phase timing alone.

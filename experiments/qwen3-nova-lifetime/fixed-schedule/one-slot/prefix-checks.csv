@@ -1,0 +1,6 @@
+seed,passed,prefix_steps,matched_prefix_steps,first_schedule_difference,first_different_request,first_different_choice,adaptive_invalid,fixed_invalid
+42,True,33,33,34,34,39,0,0
+143,True,33,33,34,34,34,0,0
+244,True,33,33,34,34,38,0,0
+345,True,33,33,34,34,36,0,0
+446,True,33,33,34,34,37,0,0
