@@ -1,0 +1,311 @@
+{
+  "full": {
+    "staged": {
+      "default_success_rate": {
+        "mean": 0.05500000000000001,
+        "sd": 0.13577885489242217
+      },
+      "heldout_target_success_rate": {
+        "mean": 0.034999999999999996,
+        "sd": 0.11886212655091245
+      },
+      "default_min_distance": {
+        "mean": 0.5297813169005716,
+        "sd": 0.24301335256490944
+      },
+      "heldout_target_min_distance": {
+        "mean": 0.47632200183778617,
+        "sd": 0.24847848684418689
+      },
+      "heldout_mse_default": {
+        "mean": 0.007314418354439685,
+        "sd": 0.0076954197742326435
+      },
+      "coverage_cells": {
+        "mean": 83.45,
+        "sd": 13.40101412159466
+      },
+      "training_action_entropy": {
+        "mean": 2.8929904880509474,
+        "sd": 0.19146675065349616
+      },
+      "default_action_entropy": {
+        "mean": 1.9585474747109455,
+        "sd": 0.6046766074461792
+      },
+      "heldout_action_entropy": {
+        "mean": 1.9242395793887064,
+        "sd": 0.5821746330810599
+      },
+      "training_forced_random_fraction": {
+        "mean": 0.19948000000000002,
+        "sd": 0.008440294076782167
+      },
+      "default_forced_random_fraction": {
+        "mean": 0.19942,
+        "sd": 0.008832550521675416
+      },
+      "heldout_forced_random_fraction": {
+        "mean": 0.19890000000000002,
+        "sd": 0.013447333164266037
+      }
+    },
+    "ungated": {
+      "default_success_rate": {
+        "mean": 0.05,
+        "sd": 0.14849674087764367
+      },
+      "heldout_target_success_rate": {
+        "mean": 0.04,
+        "sd": 0.1373746514892572
+      },
+      "default_min_distance": {
+        "mean": 0.5979508276722239,
+        "sd": 0.23273904954895527
+      },
+      "heldout_target_min_distance": {
+        "mean": 0.5688966265665327,
+        "sd": 0.238393948528712
+      },
+      "heldout_mse_default": {
+        "mean": 0.01644971656768702,
+        "sd": 0.022507684286227292
+      },
+      "coverage_cells": {
+        "mean": 40.65,
+        "sd": 24.382160355262688
+      },
+      "training_action_entropy": {
+        "mean": 2.6928271922385276,
+        "sd": 0.3031016844163863
+      },
+      "default_action_entropy": {
+        "mean": 1.8647432462215547,
+        "sd": 0.6280238339085916
+      },
+      "heldout_action_entropy": {
+        "mean": 1.839652247453241,
+        "sd": 0.6367443916926856
+      },
+      "training_forced_random_fraction": {
+        "mean": 0.19948000000000002,
+        "sd": 0.008440294076782167
+      },
+      "default_forced_random_fraction": {
+        "mean": 0.19942,
+        "sd": 0.008832550521675416
+      },
+      "heldout_forced_random_fraction": {
+        "mean": 0.19890000000000002,
+        "sd": 0.013447333164266037
+      }
+    },
+    "one_g_reached": 80
+  },
+  "goal_only": {
+    "staged": {
+      "default_success_rate": {
+        "mean": 0.06999999999999999,
+        "sd": 0.166717940830829
+      },
+      "heldout_target_success_rate": {
+        "mean": 0.065,
+        "sd": 0.14597154622628447
+      },
+      "default_min_distance": {
+        "mean": 0.4655438297878117,
+        "sd": 0.253258745632848
+      },
+      "heldout_target_min_distance": {
+        "mean": 0.42702618082206323,
+        "sd": 0.25531499007091085
+      },
+      "heldout_mse_default": {
+        "mean": 0.008435614969757168,
+        "sd": 0.0067294356991394804
+      },
+      "coverage_cells": {
+        "mean": 87.8,
+        "sd": 11.929708660229249
+      },
+      "training_action_entropy": {
+        "mean": 2.9092568124016602,
+        "sd": 0.19468373371479727
+      },
+      "default_action_entropy": {
+        "mean": 1.8548090282233836,
+        "sd": 0.6723339810436094
+      },
+      "heldout_action_entropy": {
+        "mean": 1.8262596425532773,
+        "sd": 0.6492234886168123
+      },
+      "training_forced_random_fraction": {
+        "mean": 0.19948000000000002,
+        "sd": 0.008440294076782167
+      },
+      "default_forced_random_fraction": {
+        "mean": 0.19942,
+        "sd": 0.008832550521675416
+      },
+      "heldout_forced_random_fraction": {
+        "mean": 0.19890000000000002,
+        "sd": 0.013447333164266037
+      }
+    },
+    "ungated": {
+      "default_success_rate": {
+        "mean": 0.030000000000000006,
+        "sd": 0.11591331863033445
+      },
+      "heldout_target_success_rate": {
+        "mean": 0.035,
+        "sd": 0.11886212655091244
+      },
+      "default_min_distance": {
+        "mean": 0.518141741639836,
+        "sd": 0.23651317149055698
+      },
+      "heldout_target_min_distance": {
+        "mean": 0.458921675448544,
+        "sd": 0.25191574439456726
+      },
+      "heldout_mse_default": {
+        "mean": 0.022133782120494737,
+        "sd": 0.0276241741438816
+      },
+      "coverage_cells": {
+        "mean": 38.3,
+        "sd": 18.572380927962183
+      },
+      "training_action_entropy": {
+        "mean": 2.6505835229972496,
+        "sd": 0.30026338838618716
+      },
+      "default_action_entropy": {
+        "mean": 1.819072808827213,
+        "sd": 0.5750148051069922
+      },
+      "heldout_action_entropy": {
+        "mean": 1.791095366736841,
+        "sd": 0.561516368325466
+      },
+      "training_forced_random_fraction": {
+        "mean": 0.19948000000000002,
+        "sd": 0.008440294076782167
+      },
+      "default_forced_random_fraction": {
+        "mean": 0.19942,
+        "sd": 0.008832550521675416
+      },
+      "heldout_forced_random_fraction": {
+        "mean": 0.19890000000000002,
+        "sd": 0.013447333164266037
+      }
+    },
+    "one_g_reached": 80
+  },
+  "random": {
+    "staged": {
+      "default_success_rate": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "heldout_target_success_rate": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "default_min_distance": {
+        "mean": 0.7226878063265756,
+        "sd": 0.013384574269679532
+      },
+      "heldout_target_min_distance": {
+        "mean": 0.6836556553177244,
+        "sd": 0.021317884512241887
+      },
+      "heldout_mse_default": {
+        "mean": 0.00224429134740231,
+        "sd": 0.0014944696300594272
+      },
+      "coverage_cells": {
+        "mean": 84.125,
+        "sd": 7.373505932973116
+      },
+      "training_action_entropy": {
+        "mean": 3.2142052519205393,
+        "sd": 0.00134516934824048
+      },
+      "default_action_entropy": {
+        "mean": 3.2084873869823816,
+        "sd": 0.0030404785205705672
+      },
+      "heldout_action_entropy": {
+        "mean": 3.208830393441622,
+        "sd": 0.0031851973966145345
+      },
+      "training_forced_random_fraction": {
+        "mean": 1.0,
+        "sd": 0.0
+      },
+      "default_forced_random_fraction": {
+        "mean": 1.0,
+        "sd": 0.0
+      },
+      "heldout_forced_random_fraction": {
+        "mean": 1.0,
+        "sd": 0.0
+      }
+    },
+    "ungated": {
+      "default_success_rate": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "heldout_target_success_rate": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "default_min_distance": {
+        "mean": 0.7226878063265756,
+        "sd": 0.013384574269679532
+      },
+      "heldout_target_min_distance": {
+        "mean": 0.6836556553177244,
+        "sd": 0.021317884512241887
+      },
+      "heldout_mse_default": {
+        "mean": 0.0024325300045235994,
+        "sd": 0.0014434015907614098
+      },
+      "coverage_cells": {
+        "mean": 23.975,
+        "sd": 4.752799444969519
+      },
+      "training_action_entropy": {
+        "mean": 3.2142052519205393,
+        "sd": 0.00134516934824048
+      },
+      "default_action_entropy": {
+        "mean": 3.2084873869823816,
+        "sd": 0.0030404785205705672
+      },
+      "heldout_action_entropy": {
+        "mean": 3.208830393441622,
+        "sd": 0.0031851973966145345
+      },
+      "training_forced_random_fraction": {
+        "mean": 1.0,
+        "sd": 0.0
+      },
+      "default_forced_random_fraction": {
+        "mean": 1.0,
+        "sd": 0.0
+      },
+      "heldout_forced_random_fraction": {
+        "mean": 1.0,
+        "sd": 0.0
+      }
+    },
+    "one_g_reached": 80
+  }
+}

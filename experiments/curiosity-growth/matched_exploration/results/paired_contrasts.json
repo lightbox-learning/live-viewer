@@ -1,0 +1,192 @@
+{
+  "rows": 240,
+  "seeds": 40,
+  "bootstrap_resamples": 10000,
+  "bootstrap_rng_seed": 2026,
+  "resampling_unit": "training seed; paired within schedule",
+  "multiple_comparison_correction": "none; exploratory contrasts",
+  "contrasts": [
+    {
+      "training": "staged",
+      "contrast": "full_minus_goal_only",
+      "metric": "default_success_rate",
+      "n_seeds": 40,
+      "mean_difference": -0.015000000000000003,
+      "bootstrap_95_percent_interval": [
+        -0.085,
+        0.05
+      ],
+      "seeds_full_higher": 6,
+      "seeds_tied": 26
+    },
+    {
+      "training": "staged",
+      "contrast": "full_minus_goal_only",
+      "metric": "heldout_target_success_rate",
+      "n_seeds": 40,
+      "mean_difference": -0.030000000000000006,
+      "bootstrap_95_percent_interval": [
+        -0.09000000000000001,
+        0.030000000000000006
+      ],
+      "seeds_full_higher": 4,
+      "seeds_tied": 28
+    },
+    {
+      "training": "staged",
+      "contrast": "full_minus_goal_only",
+      "metric": "heldout_mse_default",
+      "n_seeds": 40,
+      "mean_difference": -0.001121196615317483,
+      "bootstrap_95_percent_interval": [
+        -0.00359994130161519,
+        0.0015641582299687486
+      ],
+      "seeds_full_higher": 18,
+      "seeds_tied": 0
+    },
+    {
+      "training": "staged",
+      "contrast": "full_minus_goal_only",
+      "metric": "coverage_cells",
+      "n_seeds": 40,
+      "mean_difference": -4.35,
+      "bootstrap_95_percent_interval": [
+        -8.325,
+        -0.6
+      ],
+      "seeds_full_higher": 16,
+      "seeds_tied": 2
+    },
+    {
+      "training": "staged",
+      "contrast": "full_minus_goal_only",
+      "metric": "training_action_entropy",
+      "n_seeds": 40,
+      "mean_difference": -0.016266324350712534,
+      "bootstrap_95_percent_interval": [
+        -0.08580904380704124,
+        0.05509106300412314
+      ],
+      "seeds_full_higher": 16,
+      "seeds_tied": 0
+    },
+    {
+      "training": "staged",
+      "contrast": "full_minus_goal_only",
+      "metric": "default_action_entropy",
+      "n_seeds": 40,
+      "mean_difference": 0.10373844648756148,
+      "bootstrap_95_percent_interval": [
+        -0.20576328373793995,
+        0.4115961972619014
+      ],
+      "seeds_full_higher": 21,
+      "seeds_tied": 0
+    },
+    {
+      "training": "staged",
+      "contrast": "full_minus_goal_only",
+      "metric": "heldout_action_entropy",
+      "n_seeds": 40,
+      "mean_difference": 0.0979799368354288,
+      "bootstrap_95_percent_interval": [
+        -0.1979930140181682,
+        0.39349269836871564
+      ],
+      "seeds_full_higher": 21,
+      "seeds_tied": 0
+    },
+    {
+      "training": "ungated",
+      "contrast": "full_minus_goal_only",
+      "metric": "default_success_rate",
+      "n_seeds": 40,
+      "mean_difference": 0.02,
+      "bootstrap_95_percent_interval": [
+        -0.04,
+        0.08499999999999999
+      ],
+      "seeds_full_higher": 5,
+      "seeds_tied": 32
+    },
+    {
+      "training": "ungated",
+      "contrast": "full_minus_goal_only",
+      "metric": "heldout_target_success_rate",
+      "n_seeds": 40,
+      "mean_difference": 0.005000000000000002,
+      "bootstrap_95_percent_interval": [
+        -0.05,
+        0.065
+      ],
+      "seeds_full_higher": 5,
+      "seeds_tied": 31
+    },
+    {
+      "training": "ungated",
+      "contrast": "full_minus_goal_only",
+      "metric": "heldout_mse_default",
+      "n_seeds": 40,
+      "mean_difference": -0.005684065552807721,
+      "bootstrap_95_percent_interval": [
+        -0.01583994748911223,
+        0.004634775892515492
+      ],
+      "seeds_full_higher": 15,
+      "seeds_tied": 0
+    },
+    {
+      "training": "ungated",
+      "contrast": "full_minus_goal_only",
+      "metric": "coverage_cells",
+      "n_seeds": 40,
+      "mean_difference": 2.35,
+      "bootstrap_95_percent_interval": [
+        -5.5,
+        10.325
+      ],
+      "seeds_full_higher": 19,
+      "seeds_tied": 2
+    },
+    {
+      "training": "ungated",
+      "contrast": "full_minus_goal_only",
+      "metric": "training_action_entropy",
+      "n_seeds": 40,
+      "mean_difference": 0.04224366924127738,
+      "bootstrap_95_percent_interval": [
+        -0.08026572376638118,
+        0.16810256525384643
+      ],
+      "seeds_full_higher": 21,
+      "seeds_tied": 0
+    },
+    {
+      "training": "ungated",
+      "contrast": "full_minus_goal_only",
+      "metric": "default_action_entropy",
+      "n_seeds": 40,
+      "mean_difference": 0.045670437394342046,
+      "bootstrap_95_percent_interval": [
+        -0.20171573621092662,
+        0.2949512179099275
+      ],
+      "seeds_full_higher": 21,
+      "seeds_tied": 0
+    },
+    {
+      "training": "ungated",
+      "contrast": "full_minus_goal_only",
+      "metric": "heldout_action_entropy",
+      "n_seeds": 40,
+      "mean_difference": 0.04855688071640021,
+      "bootstrap_95_percent_interval": [
+        -0.19898690425597929,
+        0.29330453250327243
+      ],
+      "seeds_full_higher": 22,
+      "seeds_tied": 0
+    }
+  ]
+}

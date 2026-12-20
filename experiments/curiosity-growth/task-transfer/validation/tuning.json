@@ -1,0 +1,529 @@
+{
+  "task_families": [
+    "reach",
+    "waypoint",
+    "avoidance"
+  ],
+  "validation_seeds": [
+    2000,
+    2001,
+    2002,
+    2003
+  ],
+  "validation_pretrain_episodes": 50,
+  "eval_episodes": 10,
+  "epsilon_random_action_fraction": 0.2,
+  "selection_rule": "for each held-out task fold, select each policy separately by source-task success, tie-break by closest distance; held-out task results are not used in tuning",
+  "selected": {
+    "reach": {
+      "full": {
+        "eta": 1.0,
+        "beta": 2.0,
+        "actor_learning_rate": 10.0,
+        "mean_source_success_rate": 0.225,
+        "mean_source_min_goal_distance": 0.11191646322720339,
+        "validation_rows": 4
+      },
+      "goal_only": {
+        "eta": 0.0,
+        "beta": 0.5,
+        "actor_learning_rate": 10.0,
+        "mean_source_success_rate": 0.125,
+        "mean_source_min_goal_distance": 0.25849040881003416,
+        "validation_rows": 4
+      }
+    },
+    "waypoint": {
+      "full": {
+        "eta": 0.1,
+        "beta": 2.0,
+        "actor_learning_rate": 5.0,
+        "mean_source_success_rate": 0.2875,
+        "mean_source_min_goal_distance": 0.16780670906916575,
+        "validation_rows": 4
+      },
+      "goal_only": {
+        "eta": 0.0,
+        "beta": 0.5,
+        "actor_learning_rate": 10.0,
+        "mean_source_success_rate": 0.25,
+        "mean_source_min_goal_distance": 0.21674247777725333,
+        "validation_rows": 4
+      }
+    },
+    "avoidance": {
+      "full": {
+        "eta": 0.1,
+        "beta": 0.5,
+        "actor_learning_rate": 20.0,
+        "mean_source_success_rate": 0.2625,
+        "mean_source_min_goal_distance": 0.3743120705739347,
+        "validation_rows": 4
+      },
+      "goal_only": {
+        "eta": 0.0,
+        "beta": 0.5,
+        "actor_learning_rate": 10.0,
+        "mean_source_success_rate": 0.27499999999999997,
+        "mean_source_min_goal_distance": 0.21673425131478707,
+        "validation_rows": 4
+      }
+    }
+  },
+  "ranking": {
+    "reach": {
+      "full": [
+        {
+          "eta": 1.0,
+          "beta": 2.0,
+          "actor_learning_rate": 10.0,
+          "mean_source_success_rate": 0.225,
+          "mean_source_min_goal_distance": 0.11191646322720339,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.1,
+          "beta": 2.0,
+          "actor_learning_rate": 10.0,
+          "mean_source_success_rate": 0.15,
+          "mean_source_min_goal_distance": 0.40696432022263895,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.1,
+          "beta": 2.0,
+          "actor_learning_rate": 5.0,
+          "mean_source_success_rate": 0.0875,
+          "mean_source_min_goal_distance": 0.2363067975539929,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.1,
+          "beta": 0.5,
+          "actor_learning_rate": 5.0,
+          "mean_source_success_rate": 0.0875,
+          "mean_source_min_goal_distance": 0.2796728509596904,
+          "validation_rows": 4
+        },
+        {
+          "eta": 1.0,
+          "beta": 2.0,
+          "actor_learning_rate": 20.0,
+          "mean_source_success_rate": 0.0875,
+          "mean_source_min_goal_distance": 0.4013362559458936,
+          "validation_rows": 4
+        },
+        {
+          "eta": 1.0,
+          "beta": 0.5,
+          "actor_learning_rate": 20.0,
+          "mean_source_success_rate": 0.075,
+          "mean_source_min_goal_distance": 0.4691880305651709,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.1,
+          "beta": 0.5,
+          "actor_learning_rate": 20.0,
+          "mean_source_success_rate": 0.075,
+          "mean_source_min_goal_distance": 0.5137126473159768,
+          "validation_rows": 4
+        },
+        {
+          "eta": 1.0,
+          "beta": 0.5,
+          "actor_learning_rate": 5.0,
+          "mean_source_success_rate": 0.0625,
+          "mean_source_min_goal_distance": 0.4348856011962373,
+          "validation_rows": 4
+        },
+        {
+          "eta": 1.0,
+          "beta": 2.0,
+          "actor_learning_rate": 5.0,
+          "mean_source_success_rate": 0.05,
+          "mean_source_min_goal_distance": 0.38489039644974704,
+          "validation_rows": 4
+        },
+        {
+          "eta": 1.0,
+          "beta": 0.5,
+          "actor_learning_rate": 10.0,
+          "mean_source_success_rate": 0.025,
+          "mean_source_min_goal_distance": 0.5211623512348087,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.1,
+          "beta": 2.0,
+          "actor_learning_rate": 20.0,
+          "mean_source_success_rate": 0.0125,
+          "mean_source_min_goal_distance": 0.48754630268232396,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.1,
+          "beta": 0.5,
+          "actor_learning_rate": 10.0,
+          "mean_source_success_rate": 0.0125,
+          "mean_source_min_goal_distance": 0.5270771564522874,
+          "validation_rows": 4
+        }
+      ],
+      "goal_only": [
+        {
+          "eta": 0.0,
+          "beta": 0.5,
+          "actor_learning_rate": 10.0,
+          "mean_source_success_rate": 0.125,
+          "mean_source_min_goal_distance": 0.25849040881003416,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.0,
+          "beta": 2.0,
+          "actor_learning_rate": 10.0,
+          "mean_source_success_rate": 0.125,
+          "mean_source_min_goal_distance": 0.25849040881003416,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.0,
+          "beta": 0.5,
+          "actor_learning_rate": 20.0,
+          "mean_source_success_rate": 0.0375,
+          "mean_source_min_goal_distance": 0.42733441207646106,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.0,
+          "beta": 2.0,
+          "actor_learning_rate": 20.0,
+          "mean_source_success_rate": 0.0375,
+          "mean_source_min_goal_distance": 0.42733441207646106,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.0,
+          "beta": 0.5,
+          "actor_learning_rate": 5.0,
+          "mean_source_success_rate": 0.025,
+          "mean_source_min_goal_distance": 0.4049941902645029,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.0,
+          "beta": 2.0,
+          "actor_learning_rate": 5.0,
+          "mean_source_success_rate": 0.025,
+          "mean_source_min_goal_distance": 0.4049941902645029,
+          "validation_rows": 4
+        }
+      ]
+    },
+    "waypoint": {
+      "full": [
+        {
+          "eta": 0.1,
+          "beta": 2.0,
+          "actor_learning_rate": 5.0,
+          "mean_source_success_rate": 0.2875,
+          "mean_source_min_goal_distance": 0.16780670906916575,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.1,
+          "beta": 0.5,
+          "actor_learning_rate": 5.0,
+          "mean_source_success_rate": 0.2875,
+          "mean_source_min_goal_distance": 0.3605258326921698,
+          "validation_rows": 4
+        },
+        {
+          "eta": 1.0,
+          "beta": 2.0,
+          "actor_learning_rate": 10.0,
+          "mean_source_success_rate": 0.275,
+          "mean_source_min_goal_distance": 0.21957083791637277,
+          "validation_rows": 4
+        },
+        {
+          "eta": 1.0,
+          "beta": 0.5,
+          "actor_learning_rate": 20.0,
+          "mean_source_success_rate": 0.17500000000000002,
+          "mean_source_min_goal_distance": 0.6294035669180404,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.1,
+          "beta": 2.0,
+          "actor_learning_rate": 10.0,
+          "mean_source_success_rate": 0.125,
+          "mean_source_min_goal_distance": 0.5048127909638658,
+          "validation_rows": 4
+        },
+        {
+          "eta": 1.0,
+          "beta": 0.5,
+          "actor_learning_rate": 5.0,
+          "mean_source_success_rate": 0.1,
+          "mean_source_min_goal_distance": 0.5307753461702961,
+          "validation_rows": 4
+        },
+        {
+          "eta": 1.0,
+          "beta": 2.0,
+          "actor_learning_rate": 5.0,
+          "mean_source_success_rate": 0.1,
+          "mean_source_min_goal_distance": 0.6624761140923805,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.1,
+          "beta": 0.5,
+          "actor_learning_rate": 20.0,
+          "mean_source_success_rate": 0.0875,
+          "mean_source_min_goal_distance": 0.6149523487668545,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.1,
+          "beta": 0.5,
+          "actor_learning_rate": 10.0,
+          "mean_source_success_rate": 0.075,
+          "mean_source_min_goal_distance": 0.5436784155299257,
+          "validation_rows": 4
+        },
+        {
+          "eta": 1.0,
+          "beta": 0.5,
+          "actor_learning_rate": 10.0,
+          "mean_source_success_rate": 0.0625,
+          "mean_source_min_goal_distance": 0.7968079187366741,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.1,
+          "beta": 2.0,
+          "actor_learning_rate": 20.0,
+          "mean_source_success_rate": 0.0375,
+          "mean_source_min_goal_distance": 0.611962134816998,
+          "validation_rows": 4
+        },
+        {
+          "eta": 1.0,
+          "beta": 2.0,
+          "actor_learning_rate": 20.0,
+          "mean_source_success_rate": 0.0125,
+          "mean_source_min_goal_distance": 0.7351084686115207,
+          "validation_rows": 4
+        }
+      ],
+      "goal_only": [
+        {
+          "eta": 0.0,
+          "beta": 0.5,
+          "actor_learning_rate": 10.0,
+          "mean_source_success_rate": 0.25,
+          "mean_source_min_goal_distance": 0.21674247777725333,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.0,
+          "beta": 2.0,
+          "actor_learning_rate": 10.0,
+          "mean_source_success_rate": 0.25,
+          "mean_source_min_goal_distance": 0.21674247777725333,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.0,
+          "beta": 0.5,
+          "actor_learning_rate": 5.0,
+          "mean_source_success_rate": 0.0875,
+          "mean_source_min_goal_distance": 0.5004592313253658,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.0,
+          "beta": 2.0,
+          "actor_learning_rate": 5.0,
+          "mean_source_success_rate": 0.0875,
+          "mean_source_min_goal_distance": 0.5004592313253658,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.0,
+          "beta": 0.5,
+          "actor_learning_rate": 20.0,
+          "mean_source_success_rate": 0.05,
+          "mean_source_min_goal_distance": 0.5941880714145801,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.0,
+          "beta": 2.0,
+          "actor_learning_rate": 20.0,
+          "mean_source_success_rate": 0.05,
+          "mean_source_min_goal_distance": 0.5941880714145801,
+          "validation_rows": 4
+        }
+      ]
+    },
+    "avoidance": {
+      "full": [
+        {
+          "eta": 0.1,
+          "beta": 0.5,
+          "actor_learning_rate": 20.0,
+          "mean_source_success_rate": 0.2625,
+          "mean_source_min_goal_distance": 0.3743120705739347,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.1,
+          "beta": 0.5,
+          "actor_learning_rate": 5.0,
+          "mean_source_success_rate": 0.26249999999999996,
+          "mean_source_min_goal_distance": 0.20727700818691563,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.1,
+          "beta": 2.0,
+          "actor_learning_rate": 10.0,
+          "mean_source_success_rate": 0.22499999999999998,
+          "mean_source_min_goal_distance": 0.2052859409725538,
+          "validation_rows": 4
+        },
+        {
+          "eta": 1.0,
+          "beta": 2.0,
+          "actor_learning_rate": 20.0,
+          "mean_source_success_rate": 0.2125,
+          "mean_source_min_goal_distance": 0.29410787473751393,
+          "validation_rows": 4
+        },
+        {
+          "eta": 1.0,
+          "beta": 2.0,
+          "actor_learning_rate": 10.0,
+          "mean_source_success_rate": 0.19999999999999998,
+          "mean_source_min_goal_distance": 0.41238868513059995,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.1,
+          "beta": 0.5,
+          "actor_learning_rate": 10.0,
+          "mean_source_success_rate": 0.17500000000000002,
+          "mean_source_min_goal_distance": 0.22676128714013163,
+          "validation_rows": 4
+        },
+        {
+          "eta": 1.0,
+          "beta": 2.0,
+          "actor_learning_rate": 5.0,
+          "mean_source_success_rate": 0.175,
+          "mean_source_min_goal_distance": 0.22504020168210223,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.1,
+          "beta": 2.0,
+          "actor_learning_rate": 20.0,
+          "mean_source_success_rate": 0.175,
+          "mean_source_min_goal_distance": 0.3890127277438613,
+          "validation_rows": 4
+        },
+        {
+          "eta": 1.0,
+          "beta": 0.5,
+          "actor_learning_rate": 20.0,
+          "mean_source_success_rate": 0.175,
+          "mean_source_min_goal_distance": 0.47005892263465515,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.1,
+          "beta": 2.0,
+          "actor_learning_rate": 5.0,
+          "mean_source_success_rate": 0.1625,
+          "mean_source_min_goal_distance": 0.2156371657678059,
+          "validation_rows": 4
+        },
+        {
+          "eta": 1.0,
+          "beta": 0.5,
+          "actor_learning_rate": 5.0,
+          "mean_source_success_rate": 0.0875,
+          "mean_source_min_goal_distance": 0.4029660192705508,
+          "validation_rows": 4
+        },
+        {
+          "eta": 1.0,
+          "beta": 0.5,
+          "actor_learning_rate": 10.0,
+          "mean_source_success_rate": 0.05,
+          "mean_source_min_goal_distance": 0.508559086862781,
+          "validation_rows": 4
+        }
+      ],
+      "goal_only": [
+        {
+          "eta": 0.0,
+          "beta": 0.5,
+          "actor_learning_rate": 10.0,
+          "mean_source_success_rate": 0.27499999999999997,
+          "mean_source_min_goal_distance": 0.21673425131478707,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.0,
+          "beta": 2.0,
+          "actor_learning_rate": 10.0,
+          "mean_source_success_rate": 0.27499999999999997,
+          "mean_source_min_goal_distance": 0.21673425131478707,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.0,
+          "beta": 0.5,
+          "actor_learning_rate": 20.0,
+          "mean_source_success_rate": 0.2375,
+          "mean_source_min_goal_distance": 0.28343076579150295,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.0,
+          "beta": 2.0,
+          "actor_learning_rate": 20.0,
+          "mean_source_success_rate": 0.2375,
+          "mean_source_min_goal_distance": 0.28343076579150295,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.0,
+          "beta": 0.5,
+          "actor_learning_rate": 5.0,
+          "mean_source_success_rate": 0.15,
+          "mean_source_min_goal_distance": 0.22439388092091825,
+          "validation_rows": 4
+        },
+        {
+          "eta": 0.0,
+          "beta": 2.0,
+          "actor_learning_rate": 5.0,
+          "mean_source_success_rate": 0.15,
+          "mean_source_min_goal_distance": 0.22439388092091825,
+          "validation_rows": 4
+        }
+      ]
+    }
+  },
+  "model": {
+    "hidden_size": 64,
+    "learning_rate": 0.003
+  }
+}

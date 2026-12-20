@@ -1,0 +1,1630 @@
+{
+  "rows": 1080,
+  "seed_count": 20,
+  "bootstrap_resamples": 10000,
+  "bootstrap_rng_seed": 2027,
+  "resampling_unit": "training seed, paired within held-out task and dynamics",
+  "multiple_comparison_correction": "none; exploratory contrasts",
+  "contrasts": [
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "reach",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 0,
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": -0.075,
+      "bootstrap_95_percent_interval": [
+        -0.185,
+        0.03
+      ],
+      "seeds_positive": 6,
+      "seeds_tied": 5
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "reach",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 0,
+      "metric": "collision_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.0,
+      "bootstrap_95_percent_interval": [
+        0.0,
+        0.0
+      ],
+      "seeds_positive": 0,
+      "seeds_tied": 20
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "reach",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 0,
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": 0.21363850928995717,
+      "bootstrap_95_percent_interval": [
+        0.06995225935654593,
+        0.35709505741053366
+      ],
+      "seeds_positive": 14,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "reach",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 0,
+      "metric": "heldout_mse",
+      "n_seeds": 20,
+      "mean_difference": 0.00036040684776391036,
+      "bootstrap_95_percent_interval": [
+        -0.0037846682624478136,
+        0.004333141259484388
+      ],
+      "seeds_positive": 11,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "reach",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 5,
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": -0.185,
+      "bootstrap_95_percent_interval": [
+        -0.32999999999999996,
+        -0.03999999999999998
+      ],
+      "seeds_positive": 3,
+      "seeds_tied": 6
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "reach",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 5,
+      "metric": "collision_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.0,
+      "bootstrap_95_percent_interval": [
+        0.0,
+        0.0
+      ],
+      "seeds_positive": 0,
+      "seeds_tied": 20
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "reach",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 5,
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": 0.20204782648380598,
+      "bootstrap_95_percent_interval": [
+        0.09529898835707293,
+        0.31087890548732816
+      ],
+      "seeds_positive": 14,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "reach",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 5,
+      "metric": "heldout_mse",
+      "n_seeds": 20,
+      "mean_difference": -0.008406843922695601,
+      "bootstrap_95_percent_interval": [
+        -0.017978898422555425,
+        -0.00012729863847487947
+      ],
+      "seeds_positive": 9,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "reach",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 10,
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": -0.135,
+      "bootstrap_95_percent_interval": [
+        -0.29500000000000004,
+        0.024999999999999998
+      ],
+      "seeds_positive": 5,
+      "seeds_tied": 3
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "reach",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 10,
+      "metric": "collision_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.0,
+      "bootstrap_95_percent_interval": [
+        0.0,
+        0.0
+      ],
+      "seeds_positive": 0,
+      "seeds_tied": 20
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "reach",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 10,
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": 0.11327679098944987,
+      "bootstrap_95_percent_interval": [
+        -0.00204106061359115,
+        0.2367859061799159
+      ],
+      "seeds_positive": 14,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "reach",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 10,
+      "metric": "heldout_mse",
+      "n_seeds": 20,
+      "mean_difference": -0.012501350206510031,
+      "bootstrap_95_percent_interval": [
+        -0.021357988664928145,
+        -0.004461796485088663
+      ],
+      "seeds_positive": 5,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "reach",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 0,
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.145,
+      "bootstrap_95_percent_interval": [
+        0.05,
+        0.255
+      ],
+      "seeds_positive": 8,
+      "seeds_tied": 11
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "reach",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 0,
+      "metric": "collision_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.0,
+      "bootstrap_95_percent_interval": [
+        0.0,
+        0.0
+      ],
+      "seeds_positive": 0,
+      "seeds_tied": 20
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "reach",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 0,
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": -0.20733966503908116,
+      "bootstrap_95_percent_interval": [
+        -0.35650786968312603,
+        -0.06595224691849208
+      ],
+      "seeds_positive": 6,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "reach",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 0,
+      "metric": "heldout_mse",
+      "n_seeds": 20,
+      "mean_difference": -0.003023055711053781,
+      "bootstrap_95_percent_interval": [
+        -0.007343356623827843,
+        0.0011249943108942641
+      ],
+      "seeds_positive": 5,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "reach",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 5,
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": -0.024999999999999998,
+      "bootstrap_95_percent_interval": [
+        -0.11499999999999999,
+        0.065
+      ],
+      "seeds_positive": 6,
+      "seeds_tied": 7
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "reach",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 5,
+      "metric": "collision_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.0,
+      "bootstrap_95_percent_interval": [
+        0.0,
+        0.0
+      ],
+      "seeds_positive": 0,
+      "seeds_tied": 20
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "reach",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 5,
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": 0.03417425982511101,
+      "bootstrap_95_percent_interval": [
+        -0.1323610960725794,
+        0.19662009085620236
+      ],
+      "seeds_positive": 13,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "reach",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 5,
+      "metric": "heldout_mse",
+      "n_seeds": 20,
+      "mean_difference": -0.005427717575945808,
+      "bootstrap_95_percent_interval": [
+        -0.017998457294466905,
+        0.007174919571478889
+      ],
+      "seeds_positive": 9,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "reach",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 10,
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": -0.10999999999999999,
+      "bootstrap_95_percent_interval": [
+        -0.22999999999999998,
+        2.7755575615628915e-18
+      ],
+      "seeds_positive": 5,
+      "seeds_tied": 6
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "reach",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 10,
+      "metric": "collision_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.0,
+      "bootstrap_95_percent_interval": [
+        0.0,
+        0.0
+      ],
+      "seeds_positive": 0,
+      "seeds_tied": 20
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "reach",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 10,
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": 0.14075473450047377,
+      "bootstrap_95_percent_interval": [
+        -0.01277596617620516,
+        0.2886985554311716
+      ],
+      "seeds_positive": 12,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "reach",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 10,
+      "metric": "heldout_mse",
+      "n_seeds": 20,
+      "mean_difference": -0.015263211968666196,
+      "bootstrap_95_percent_interval": [
+        -0.026982351308518476,
+        -0.0035539505957556013
+      ],
+      "seeds_positive": 7,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 0,
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": -0.135,
+      "bootstrap_95_percent_interval": [
+        -0.2899999999999999,
+        0.01499999999999999
+      ],
+      "seeds_positive": 7,
+      "seeds_tied": 2
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 0,
+      "metric": "collision_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.0,
+      "bootstrap_95_percent_interval": [
+        0.0,
+        0.0
+      ],
+      "seeds_positive": 0,
+      "seeds_tied": 20
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 0,
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": 0.041729724954993344,
+      "bootstrap_95_percent_interval": [
+        -0.0029083794271960576,
+        0.08518033406554018
+      ],
+      "seeds_positive": 13,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 0,
+      "metric": "heldout_mse",
+      "n_seeds": 20,
+      "mean_difference": -0.00079529226766255,
+      "bootstrap_95_percent_interval": [
+        -0.0028021697574821024,
+        0.0011211916481863357
+      ],
+      "seeds_positive": 10,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 5,
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": -0.09,
+      "bootstrap_95_percent_interval": [
+        -0.24499999999999997,
+        0.06
+      ],
+      "seeds_positive": 5,
+      "seeds_tied": 7
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 5,
+      "metric": "collision_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.0,
+      "bootstrap_95_percent_interval": [
+        0.0,
+        0.0
+      ],
+      "seeds_positive": 0,
+      "seeds_tied": 20
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 5,
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": 0.007664519631237023,
+      "bootstrap_95_percent_interval": [
+        -0.036628172210535374,
+        0.04635753390519353
+      ],
+      "seeds_positive": 12,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 5,
+      "metric": "heldout_mse",
+      "n_seeds": 20,
+      "mean_difference": -0.01707471156583511,
+      "bootstrap_95_percent_interval": [
+        -0.02518428331905108,
+        -0.008576448208513847
+      ],
+      "seeds_positive": 4,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 10,
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.010000000000000009,
+      "bootstrap_95_percent_interval": [
+        -0.125,
+        0.16
+      ],
+      "seeds_positive": 7,
+      "seeds_tied": 5
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 10,
+      "metric": "collision_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.0,
+      "bootstrap_95_percent_interval": [
+        0.0,
+        0.0
+      ],
+      "seeds_positive": 0,
+      "seeds_tied": 20
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 10,
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": 0.0050292194188556036,
+      "bootstrap_95_percent_interval": [
+        -0.02880669384558461,
+        0.03706884388332175
+      ],
+      "seeds_positive": 12,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 10,
+      "metric": "heldout_mse",
+      "n_seeds": 20,
+      "mean_difference": -0.011919228331494012,
+      "bootstrap_95_percent_interval": [
+        -0.019143205862653268,
+        -0.004124787823052859
+      ],
+      "seeds_positive": 3,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 0,
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.005,
+      "bootstrap_95_percent_interval": [
+        -0.034999999999999996,
+        0.045124999999998194
+      ],
+      "seeds_positive": 3,
+      "seeds_tied": 14
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 0,
+      "metric": "collision_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.0,
+      "bootstrap_95_percent_interval": [
+        0.0,
+        0.0
+      ],
+      "seeds_positive": 0,
+      "seeds_tied": 20
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 0,
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": -0.026817622038948052,
+      "bootstrap_95_percent_interval": [
+        -0.08646183159212797,
+        0.033859272483139635
+      ],
+      "seeds_positive": 9,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 0,
+      "metric": "heldout_mse",
+      "n_seeds": 20,
+      "mean_difference": -0.003052535411209785,
+      "bootstrap_95_percent_interval": [
+        -0.0074716831063582605,
+        0.0005874306238529924
+      ],
+      "seeds_positive": 9,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 5,
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": -0.06499999999999999,
+      "bootstrap_95_percent_interval": [
+        -0.1851249999999999,
+        0.030000000000000006
+      ],
+      "seeds_positive": 2,
+      "seeds_tied": 14
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 5,
+      "metric": "collision_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.0,
+      "bootstrap_95_percent_interval": [
+        0.0,
+        0.0
+      ],
+      "seeds_positive": 0,
+      "seeds_tied": 20
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 5,
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": -0.022057920525726,
+      "bootstrap_95_percent_interval": [
+        -0.09962835027775932,
+        0.06082851019642104
+      ],
+      "seeds_positive": 9,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 5,
+      "metric": "heldout_mse",
+      "n_seeds": 20,
+      "mean_difference": -0.021118716267934233,
+      "bootstrap_95_percent_interval": [
+        -0.03546618213329966,
+        -0.008153135040688176
+      ],
+      "seeds_positive": 6,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 10,
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.015000000000000003,
+      "bootstrap_95_percent_interval": [
+        -0.07999999999999999,
+        0.09
+      ],
+      "seeds_positive": 6,
+      "seeds_tied": 12
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 10,
+      "metric": "collision_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.0,
+      "bootstrap_95_percent_interval": [
+        0.0,
+        0.0
+      ],
+      "seeds_positive": 0,
+      "seeds_tied": 20
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 10,
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": -0.07374108290332748,
+      "bootstrap_95_percent_interval": [
+        -0.14276502893962056,
+        0.002222877892936914
+      ],
+      "seeds_positive": 7,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 10,
+      "metric": "heldout_mse",
+      "n_seeds": 20,
+      "mean_difference": -0.022190807894045723,
+      "bootstrap_95_percent_interval": [
+        -0.03391669640891841,
+        -0.009714780308279656
+      ],
+      "seeds_positive": 4,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 0,
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": -0.025000000000000012,
+      "bootstrap_95_percent_interval": [
+        -0.11999999999999997,
+        0.05499999999999999
+      ],
+      "seeds_positive": 7,
+      "seeds_tied": 6
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 0,
+      "metric": "collision_rate",
+      "n_seeds": 20,
+      "mean_difference": -0.07500000000000002,
+      "bootstrap_95_percent_interval": [
+        -0.21500000000000002,
+        0.07999999999999999
+      ],
+      "seeds_positive": 3,
+      "seeds_tied": 5
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 0,
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": 0.12194278256519513,
+      "bootstrap_95_percent_interval": [
+        -0.05703842386721618,
+        0.29922303035559483
+      ],
+      "seeds_positive": 13,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 0,
+      "metric": "heldout_mse",
+      "n_seeds": 20,
+      "mean_difference": 0.005355394889512276,
+      "bootstrap_95_percent_interval": [
+        -0.0007357472585779274,
+        0.011796534188535934
+      ],
+      "seeds_positive": 15,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 5,
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.009999999999999995,
+      "bootstrap_95_percent_interval": [
+        -0.08,
+        0.11000000000000001
+      ],
+      "seeds_positive": 5,
+      "seeds_tied": 8
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 5,
+      "metric": "collision_rate",
+      "n_seeds": 20,
+      "mean_difference": -0.08499999999999999,
+      "bootstrap_95_percent_interval": [
+        -0.28500000000000003,
+        0.11000000000000003
+      ],
+      "seeds_positive": 9,
+      "seeds_tied": 3
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 5,
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": 0.11191167078183602,
+      "bootstrap_95_percent_interval": [
+        -0.09192299894129645,
+        0.31304955679962093
+      ],
+      "seeds_positive": 11,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 5,
+      "metric": "heldout_mse",
+      "n_seeds": 20,
+      "mean_difference": 0.003450886855164971,
+      "bootstrap_95_percent_interval": [
+        -0.014517789165636494,
+        0.020963176869617392
+      ],
+      "seeds_positive": 11,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 10,
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": -0.015000000000000003,
+      "bootstrap_95_percent_interval": [
+        -0.06499999999999999,
+        0.03
+      ],
+      "seeds_positive": 5,
+      "seeds_tied": 9
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 10,
+      "metric": "collision_rate",
+      "n_seeds": 20,
+      "mean_difference": -0.10500000000000001,
+      "bootstrap_95_percent_interval": [
+        -0.28,
+        0.08000000000000002
+      ],
+      "seeds_positive": 3,
+      "seeds_tied": 8
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 10,
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": 0.237548112845068,
+      "bootstrap_95_percent_interval": [
+        0.011256869778584798,
+        0.4511392865002871
+      ],
+      "seeds_positive": 13,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "nominal",
+      "adaptation_episodes": 10,
+      "metric": "heldout_mse",
+      "n_seeds": 20,
+      "mean_difference": 0.003198473153573924,
+      "bootstrap_95_percent_interval": [
+        -0.009899370079333818,
+        0.01567652911838982
+      ],
+      "seeds_positive": 11,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 0,
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": -0.045,
+      "bootstrap_95_percent_interval": [
+        -0.125,
+        0.02
+      ],
+      "seeds_positive": 3,
+      "seeds_tied": 13
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 0,
+      "metric": "collision_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.009999999999999998,
+      "bootstrap_95_percent_interval": [
+        -0.09,
+        0.12
+      ],
+      "seeds_positive": 3,
+      "seeds_tied": 12
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 0,
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": 0.00785715193765379,
+      "bootstrap_95_percent_interval": [
+        -0.17890383019071446,
+        0.19168364358814532
+      ],
+      "seeds_positive": 10,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 0,
+      "metric": "heldout_mse",
+      "n_seeds": 20,
+      "mean_difference": 0.0034817161355292945,
+      "bootstrap_95_percent_interval": [
+        -0.0010999306793843858,
+        0.00808125034243761
+      ],
+      "seeds_positive": 15,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 5,
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": -0.030000000000000006,
+      "bootstrap_95_percent_interval": [
+        -0.1,
+        0.030000000000000006
+      ],
+      "seeds_positive": 3,
+      "seeds_tied": 12
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 5,
+      "metric": "collision_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.025,
+      "bootstrap_95_percent_interval": [
+        -0.039999999999999994,
+        0.12000000000000002
+      ],
+      "seeds_positive": 3,
+      "seeds_tied": 13
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 5,
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": 0.052086448873282454,
+      "bootstrap_95_percent_interval": [
+        -0.15130245950908164,
+        0.25826362815971143
+      ],
+      "seeds_positive": 13,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 5,
+      "metric": "heldout_mse",
+      "n_seeds": 20,
+      "mean_difference": -0.009924432129567826,
+      "bootstrap_95_percent_interval": [
+        -0.03343163258904367,
+        0.011669181032298699
+      ],
+      "seeds_positive": 9,
+      "seeds_tied": 0
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 10,
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": -0.024999999999999998,
+      "bootstrap_95_percent_interval": [
+        -0.1,
+        0.045
+      ],
+      "seeds_positive": 3,
+      "seeds_tied": 12
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 10,
+      "metric": "collision_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.024999999999999994,
+      "bootstrap_95_percent_interval": [
+        -0.07499999999999998,
+        0.125
+      ],
+      "seeds_positive": 4,
+      "seeds_tied": 14
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 10,
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": 0.09735495983092865,
+      "bootstrap_95_percent_interval": [
+        -0.12202193436977578,
+        0.30973690341958476
+      ],
+      "seeds_positive": 10,
+      "seeds_tied": 1
+    },
+    {
+      "type": "curiosity_minus_goal_only",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "rotated",
+      "adaptation_episodes": 10,
+      "metric": "heldout_mse",
+      "n_seeds": 20,
+      "mean_difference": -0.0067553041243620425,
+      "bootstrap_95_percent_interval": [
+        -0.038207319066134275,
+        0.022336573041000892
+      ],
+      "seeds_positive": 8,
+      "seeds_tied": 0
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "reach",
+      "dynamics_family": "nominal",
+      "policy": "full",
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.08,
+      "bootstrap_95_percent_interval": [
+        -0.019999999999999997,
+        0.195
+      ],
+      "seeds_positive": 7,
+      "seeds_tied": 7
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "reach",
+      "dynamics_family": "nominal",
+      "policy": "full",
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": -0.19537650997863,
+      "bootstrap_95_percent_interval": [
+        -0.29785138601726446,
+        -0.09835036883390152
+      ],
+      "seeds_positive": 5,
+      "seeds_tied": 0
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "reach",
+      "dynamics_family": "nominal",
+      "policy": "goal_only",
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.13999999999999999,
+      "bootstrap_95_percent_interval": [
+        0.019999999999999997,
+        0.27
+      ],
+      "seeds_positive": 10,
+      "seeds_tied": 6
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "reach",
+      "dynamics_family": "nominal",
+      "policy": "goal_only",
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": -0.09501479167812267,
+      "bootstrap_95_percent_interval": [
+        -0.21923627054012113,
+        0.029170035401408008
+      ],
+      "seeds_positive": 7,
+      "seeds_tied": 0
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "reach",
+      "dynamics_family": "nominal",
+      "policy": "random",
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": -0.049999999999999996,
+      "bootstrap_95_percent_interval": [
+        -0.07500000000000002,
+        -0.025
+      ],
+      "seeds_positive": 1,
+      "seeds_tied": 8
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "reach",
+      "dynamics_family": "nominal",
+      "policy": "random",
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": -0.004232879930699418,
+      "bootstrap_95_percent_interval": [
+        -0.027380939370138493,
+        0.018691420734485473
+      ],
+      "seeds_positive": 9,
+      "seeds_tied": 0
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "reach",
+      "dynamics_family": "rotated",
+      "policy": "full",
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": -0.039999999999999994,
+      "bootstrap_95_percent_interval": [
+        -0.145,
+        0.06000000000000001
+      ],
+      "seeds_positive": 7,
+      "seeds_tied": 7
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "reach",
+      "dynamics_family": "rotated",
+      "policy": "full",
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": 0.02070759279998739,
+      "bootstrap_95_percent_interval": [
+        -0.14779000800748252,
+        0.1878337388596455
+      ],
+      "seeds_positive": 9,
+      "seeds_tied": 0
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "reach",
+      "dynamics_family": "rotated",
+      "policy": "goal_only",
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.215,
+      "bootstrap_95_percent_interval": [
+        0.10999999999999999,
+        0.33499999999999996
+      ],
+      "seeds_positive": 11,
+      "seeds_tied": 9
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "reach",
+      "dynamics_family": "rotated",
+      "policy": "goal_only",
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": -0.32738680673956755,
+      "bootstrap_95_percent_interval": [
+        -0.4444193494585071,
+        -0.21168594810353802
+      ],
+      "seeds_positive": 3,
+      "seeds_tied": 0
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "reach",
+      "dynamics_family": "rotated",
+      "policy": "random",
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.04,
+      "bootstrap_95_percent_interval": [
+        -0.01,
+        0.09000000000000001
+      ],
+      "seeds_positive": 8,
+      "seeds_tied": 9
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "reach",
+      "dynamics_family": "rotated",
+      "policy": "random",
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": 0.08907450150768784,
+      "bootstrap_95_percent_interval": [
+        0.023878726854437662,
+        0.15197634327377282
+      ],
+      "seeds_positive": 15,
+      "seeds_tied": 0
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "nominal",
+      "policy": "full",
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.085,
+      "bootstrap_95_percent_interval": [
+        -0.029999999999999992,
+        0.19500000000000003
+      ],
+      "seeds_positive": 11,
+      "seeds_tied": 2
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "nominal",
+      "policy": "full",
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": -0.025086391654136155,
+      "bootstrap_95_percent_interval": [
+        -0.06408932308856119,
+        0.010103275331415975
+      ],
+      "seeds_positive": 9,
+      "seeds_tied": 0
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "nominal",
+      "policy": "goal_only",
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": -0.059999999999999984,
+      "bootstrap_95_percent_interval": [
+        -0.21000000000000002,
+        0.07500000000000001
+      ],
+      "seeds_positive": 7,
+      "seeds_tied": 5
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "nominal",
+      "policy": "goal_only",
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": 0.011614113882001592,
+      "bootstrap_95_percent_interval": [
+        -0.031112958662833125,
+        0.05310777128898915
+      ],
+      "seeds_positive": 13,
+      "seeds_tied": 0
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "nominal",
+      "policy": "random",
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": -0.015000000000000003,
+      "bootstrap_95_percent_interval": [
+        -0.049999999999999996,
+        0.015000000000000003
+      ],
+      "seeds_positive": 3,
+      "seeds_tied": 12
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "nominal",
+      "policy": "random",
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": -0.0092871475337071,
+      "bootstrap_95_percent_interval": [
+        -0.02662806987312706,
+        0.007356527566309855
+      ],
+      "seeds_positive": 9,
+      "seeds_tied": 0
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "rotated",
+      "policy": "full",
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.025,
+      "bootstrap_95_percent_interval": [
+        -0.019999999999999997,
+        0.07500000000000001
+      ],
+      "seeds_positive": 5,
+      "seeds_tied": 11
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "rotated",
+      "policy": "full",
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": -0.08135593279051431,
+      "bootstrap_95_percent_interval": [
+        -0.11136186466186769,
+        -0.0500459759053958
+      ],
+      "seeds_positive": 3,
+      "seeds_tied": 0
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "rotated",
+      "policy": "goal_only",
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.014999999999999996,
+      "bootstrap_95_percent_interval": [
+        -0.015000000000000003,
+        0.06
+      ],
+      "seeds_positive": 1,
+      "seeds_tied": 18
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "rotated",
+      "policy": "goal_only",
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": -0.03443247192613489,
+      "bootstrap_95_percent_interval": [
+        -0.0686258814191179,
+        -0.008617489012219027
+      ],
+      "seeds_positive": 4,
+      "seeds_tied": 0
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "rotated",
+      "policy": "random",
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.009999999999999998,
+      "bootstrap_95_percent_interval": [
+        -0.030000000000000006,
+        0.05
+      ],
+      "seeds_positive": 6,
+      "seeds_tied": 10
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "waypoint",
+      "dynamics_family": "rotated",
+      "policy": "random",
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": -0.01490932407531348,
+      "bootstrap_95_percent_interval": [
+        -0.041460079353189364,
+        0.008982042056472458
+      ],
+      "seeds_positive": 10,
+      "seeds_tied": 0
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "nominal",
+      "policy": "full",
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": -0.07499999999999998,
+      "bootstrap_95_percent_interval": [
+        -0.15,
+        -0.014875000000001816
+      ],
+      "seeds_positive": 2,
+      "seeds_tied": 12
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "nominal",
+      "policy": "full",
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": 0.195510098634817,
+      "bootstrap_95_percent_interval": [
+        0.03987813167614053,
+        0.3707413272749091
+      ],
+      "seeds_positive": 13,
+      "seeds_tied": 0
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "nominal",
+      "policy": "goal_only",
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": -0.08499999999999999,
+      "bootstrap_95_percent_interval": [
+        -0.16999999999999998,
+        -0.015000000000000003
+      ],
+      "seeds_positive": 3,
+      "seeds_tied": 9
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "nominal",
+      "policy": "goal_only",
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": 0.07990476835494413,
+      "bootstrap_95_percent_interval": [
+        -0.004634044859103731,
+        0.17069386488614216
+      ],
+      "seeds_positive": 11,
+      "seeds_tied": 0
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "nominal",
+      "policy": "random",
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": -0.010000000000000002,
+      "bootstrap_95_percent_interval": [
+        -0.04,
+        0.02
+      ],
+      "seeds_positive": 3,
+      "seeds_tied": 13
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "nominal",
+      "policy": "random",
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": 0.07337278352957066,
+      "bootstrap_95_percent_interval": [
+        0.048804283333410955,
+        0.09905149470560838
+      ],
+      "seeds_positive": 18,
+      "seeds_tied": 0
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "rotated",
+      "policy": "full",
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.015,
+      "bootstrap_95_percent_interval": [
+        -0.02,
+        0.05500000000000001
+      ],
+      "seeds_positive": 3,
+      "seeds_tied": 14
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "rotated",
+      "policy": "full",
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": 0.009974913089146786,
+      "bootstrap_95_percent_interval": [
+        -0.14054384879650522,
+        0.1499020704243853
+      ],
+      "seeds_positive": 13,
+      "seeds_tied": 0
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "rotated",
+      "policy": "goal_only",
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": -0.00500000000000001,
+      "bootstrap_95_percent_interval": [
+        -0.11000000000000001,
+        0.08499999999999999
+      ],
+      "seeds_positive": 4,
+      "seeds_tied": 14
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "rotated",
+      "policy": "goal_only",
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": -0.07952289480412807,
+      "bootstrap_95_percent_interval": [
+        -0.21405501649784994,
+        0.06063453061781588
+      ],
+      "seeds_positive": 8,
+      "seeds_tied": 0
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "rotated",
+      "policy": "random",
+      "metric": "success_rate",
+      "n_seeds": 20,
+      "mean_difference": 0.03,
+      "bootstrap_95_percent_interval": [
+        -0.005000000000000003,
+        0.07
+      ],
+      "seeds_positive": 7,
+      "seeds_tied": 10
+    },
+    {
+      "type": "final_minus_zero_shot",
+      "heldout_task_family": "avoidance",
+      "dynamics_family": "rotated",
+      "policy": "random",
+      "metric": "mean_min_goal_distance",
+      "n_seeds": 20,
+      "mean_difference": 0.11751065214149273,
+      "bootstrap_95_percent_interval": [
+        0.0861594620787234,
+        0.1488338223473132
+      ],
+      "seeds_positive": 19,
+      "seeds_tied": 0
+    }
+  ]
+}

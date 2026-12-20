@@ -1,0 +1,237 @@
+{
+  "tuning_target": "MLP64 in randomized nonlinear dynamics",
+  "validation_seeds": [
+    910,
+    911,
+    912,
+    913
+  ],
+  "training_steps": 1500,
+  "selection_rule": "maximize mean success rate averaged over default and held-out targets and both training regimes; tie-break by lower mean minimum distance",
+  "selected": {
+    "eta": 0.5,
+    "beta": 1.0,
+    "actor_learning_rate": 10.0,
+    "mean_success_rate": 0.1875,
+    "mean_min_distance": 0.3470400289432201,
+    "validation_seed_regime_rows": 8
+  },
+  "ranking": [
+    {
+      "eta": 0.5,
+      "beta": 1.0,
+      "actor_learning_rate": 10.0,
+      "mean_success_rate": 0.1875,
+      "mean_min_distance": 0.3470400289432201,
+      "validation_seed_regime_rows": 8
+    },
+    {
+      "eta": 1.0,
+      "beta": 2.0,
+      "actor_learning_rate": 10.0,
+      "mean_success_rate": 0.1875,
+      "mean_min_distance": 0.3470400289432201,
+      "validation_seed_regime_rows": 8
+    },
+    {
+      "eta": 0.5,
+      "beta": 2.0,
+      "actor_learning_rate": 10.0,
+      "mean_success_rate": 0.0625,
+      "mean_min_distance": 0.6237939344846319,
+      "validation_seed_regime_rows": 8
+    },
+    {
+      "eta": 0.5,
+      "beta": 0.5,
+      "actor_learning_rate": 10.0,
+      "mean_success_rate": 0.041666666666666664,
+      "mean_min_distance": 0.6483089214273099,
+      "validation_seed_regime_rows": 8
+    },
+    {
+      "eta": 1.0,
+      "beta": 1.0,
+      "actor_learning_rate": 10.0,
+      "mean_success_rate": 0.041666666666666664,
+      "mean_min_distance": 0.6483089214273099,
+      "validation_seed_regime_rows": 8
+    },
+    {
+      "eta": 2.0,
+      "beta": 2.0,
+      "actor_learning_rate": 10.0,
+      "mean_success_rate": 0.041666666666666664,
+      "mean_min_distance": 0.6483089214273099,
+      "validation_seed_regime_rows": 8
+    },
+    {
+      "eta": 0.5,
+      "beta": 2.0,
+      "actor_learning_rate": 5.0,
+      "mean_success_rate": 0.0,
+      "mean_min_distance": 0.6321823942532181,
+      "validation_seed_regime_rows": 8
+    },
+    {
+      "eta": 1.0,
+      "beta": 0.5,
+      "actor_learning_rate": 5.0,
+      "mean_success_rate": 0.0,
+      "mean_min_distance": 0.6726015375856567,
+      "validation_seed_regime_rows": 8
+    },
+    {
+      "eta": 2.0,
+      "beta": 1.0,
+      "actor_learning_rate": 5.0,
+      "mean_success_rate": 0.0,
+      "mean_min_distance": 0.6726015375856567,
+      "validation_seed_regime_rows": 8
+    },
+    {
+      "eta": 2.0,
+      "beta": 0.5,
+      "actor_learning_rate": 5.0,
+      "mean_success_rate": 0.0,
+      "mean_min_distance": 0.6884365154208563,
+      "validation_seed_regime_rows": 8
+    },
+    {
+      "eta": 0.5,
+      "beta": 1.0,
+      "actor_learning_rate": 2.0,
+      "mean_success_rate": 0.0,
+      "mean_min_distance": 0.6908288447361564,
+      "validation_seed_regime_rows": 8
+    },
+    {
+      "eta": 1.0,
+      "beta": 2.0,
+      "actor_learning_rate": 2.0,
+      "mean_success_rate": 0.0,
+      "mean_min_distance": 0.6908288447361564,
+      "validation_seed_regime_rows": 8
+    },
+    {
+      "eta": 0.5,
+      "beta": 1.0,
+      "actor_learning_rate": 5.0,
+      "mean_success_rate": 0.0,
+      "mean_min_distance": 0.6924844926674792,
+      "validation_seed_regime_rows": 8
+    },
+    {
+      "eta": 1.0,
+      "beta": 2.0,
+      "actor_learning_rate": 5.0,
+      "mean_success_rate": 0.0,
+      "mean_min_distance": 0.6924844926674792,
+      "validation_seed_regime_rows": 8
+    },
+    {
+      "eta": 0.5,
+      "beta": 0.5,
+      "actor_learning_rate": 5.0,
+      "mean_success_rate": 0.0,
+      "mean_min_distance": 0.6927563857529486,
+      "validation_seed_regime_rows": 8
+    },
+    {
+      "eta": 1.0,
+      "beta": 1.0,
+      "actor_learning_rate": 5.0,
+      "mean_success_rate": 0.0,
+      "mean_min_distance": 0.6927563857529486,
+      "validation_seed_regime_rows": 8
+    },
+    {
+      "eta": 2.0,
+      "beta": 2.0,
+      "actor_learning_rate": 5.0,
+      "mean_success_rate": 0.0,
+      "mean_min_distance": 0.6927563857529486,
+      "validation_seed_regime_rows": 8
+    },
+    {
+      "eta": 0.5,
+      "beta": 0.5,
+      "actor_learning_rate": 2.0,
+      "mean_success_rate": 0.0,
+      "mean_min_distance": 0.6938635852675911,
+      "validation_seed_regime_rows": 8
+    },
+    {
+      "eta": 1.0,
+      "beta": 1.0,
+      "actor_learning_rate": 2.0,
+      "mean_success_rate": 0.0,
+      "mean_min_distance": 0.6938635852675911,
+      "validation_seed_regime_rows": 8
+    },
+    {
+      "eta": 2.0,
+      "beta": 2.0,
+      "actor_learning_rate": 2.0,
+      "mean_success_rate": 0.0,
+      "mean_min_distance": 0.6938635852675911,
+      "validation_seed_regime_rows": 8
+    },
+    {
+      "eta": 2.0,
+      "beta": 0.5,
+      "actor_learning_rate": 2.0,
+      "mean_success_rate": 0.0,
+      "mean_min_distance": 0.7004596065400113,
+      "validation_seed_regime_rows": 8
+    },
+    {
+      "eta": 1.0,
+      "beta": 0.5,
+      "actor_learning_rate": 2.0,
+      "mean_success_rate": 0.0,
+      "mean_min_distance": 0.701935525897893,
+      "validation_seed_regime_rows": 8
+    },
+    {
+      "eta": 2.0,
+      "beta": 1.0,
+      "actor_learning_rate": 2.0,
+      "mean_success_rate": 0.0,
+      "mean_min_distance": 0.701935525897893,
+      "validation_seed_regime_rows": 8
+    },
+    {
+      "eta": 0.5,
+      "beta": 2.0,
+      "actor_learning_rate": 2.0,
+      "mean_success_rate": 0.0,
+      "mean_min_distance": 0.7035927489092635,
+      "validation_seed_regime_rows": 8
+    },
+    {
+      "eta": 2.0,
+      "beta": 0.5,
+      "actor_learning_rate": 10.0,
+      "mean_success_rate": 0.0,
+      "mean_min_distance": 0.7056999101534269,
+      "validation_seed_regime_rows": 8
+    },
+    {
+      "eta": 1.0,
+      "beta": 0.5,
+      "actor_learning_rate": 10.0,
+      "mean_success_rate": 0.0,
+      "mean_min_distance": 0.7199069201633401,
+      "validation_seed_regime_rows": 8
+    },
+    {
+      "eta": 2.0,
+      "beta": 1.0,
+      "actor_learning_rate": 10.0,
+      "mean_success_rate": 0.0,
+      "mean_min_distance": 0.7199069201633401,
+      "validation_seed_regime_rows": 8
+    }
+  ]
+}

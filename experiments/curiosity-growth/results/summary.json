@@ -1,0 +1,1016 @@
+{
+  "linear": {
+    "simple": {
+      "staged": {
+        "full": {
+          "default_success_rate": {
+            "mean": 0.13999999999999999,
+            "sd": 0.29091507170885533
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.13,
+            "sd": 0.23642067769572367
+          },
+          "default_min_distance": {
+            "mean": 0.374553309651916,
+            "sd": 0.2616578937013078
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.3216362923345488,
+            "sd": 0.2942546613349995
+          },
+          "heldout_mse_default": {
+            "mean": 0.011003119690622972,
+            "sd": 0.00641551239187824
+          },
+          "coverage_cells": {
+            "mean": 68.2,
+            "sd": 15.6830448171534
+          },
+          "one_g_reached": 20
+        },
+        "goal_only": {
+          "default_success_rate": {
+            "mean": 0.09,
+            "sd": 0.25526044491233285
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.06000000000000001,
+            "sd": 0.16026294183720635
+          },
+          "default_min_distance": {
+            "mean": 0.49366852776225745,
+            "sd": 0.27179132796379724
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.43879004148614786,
+            "sd": 0.2789522298591584
+          },
+          "heldout_mse_default": {
+            "mean": 0.008296014904930444,
+            "sd": 0.0052931338725947805
+          },
+          "coverage_cells": {
+            "mean": 66.5,
+            "sd": 13.865899101563405
+          },
+          "one_g_reached": 20
+        },
+        "random": {
+          "default_success_rate": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "default_min_distance": {
+            "mean": 0.7319224892062428,
+            "sd": 0.013322584317041539
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.6899801197691489,
+            "sd": 0.008791401594759156
+          },
+          "heldout_mse_default": {
+            "mean": 0.0015210866604045005,
+            "sd": 0.00042190862685897285
+          },
+          "coverage_cells": {
+            "mean": 55.2,
+            "sd": 8.4579455014361
+          },
+          "one_g_reached": 20
+        }
+      },
+      "ungated": {
+        "full": {
+          "default_success_rate": {
+            "mean": 0.15,
+            "sd": 0.31705885224903224
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.09,
+            "sd": 0.199736668746891
+          },
+          "default_min_distance": {
+            "mean": 0.47453048709672985,
+            "sd": 0.2703780989190493
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.44812540439488424,
+            "sd": 0.27153118581113606
+          },
+          "heldout_mse_default": {
+            "mean": 0.014482079688773464,
+            "sd": 0.011402725258443863
+          },
+          "coverage_cells": {
+            "mean": 42.45,
+            "sd": 26.005009638832853
+          },
+          "one_g_reached": 20
+        },
+        "goal_only": {
+          "default_success_rate": {
+            "mean": 0.09000000000000001,
+            "sd": 0.2100125309544522
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.02,
+            "sd": 0.0894427190999916
+          },
+          "default_min_distance": {
+            "mean": 0.3699430348470784,
+            "sd": 0.24151227740086198
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.30681448085750296,
+            "sd": 0.25783217821103
+          },
+          "heldout_mse_default": {
+            "mean": 0.02256565865259204,
+            "sd": 0.015101157225490965
+          },
+          "coverage_cells": {
+            "mean": 38.35,
+            "sd": 10.883473710171767
+          },
+          "one_g_reached": 20
+        },
+        "random": {
+          "default_success_rate": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "default_min_distance": {
+            "mean": 0.7319224892062428,
+            "sd": 0.013322584317041539
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.6899801197691489,
+            "sd": 0.008791401594759156
+          },
+          "heldout_mse_default": {
+            "mean": 0.0016551677040613818,
+            "sd": 0.0004686508241635571
+          },
+          "coverage_cells": {
+            "mean": 24.7,
+            "sd": 5.582868532630119
+          },
+          "one_g_reached": 20
+        }
+      }
+    },
+    "nonlinear": {
+      "staged": {
+        "full": {
+          "default_success_rate": {
+            "mean": 0.05,
+            "sd": 0.12773327473170104
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.11000000000000001,
+            "sd": 0.24687520819444916
+          },
+          "default_min_distance": {
+            "mean": 0.5164806329023907,
+            "sd": 0.25210950151497474
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.4829099333118374,
+            "sd": 0.2809293281025133
+          },
+          "heldout_mse_default": {
+            "mean": 0.008724516804076276,
+            "sd": 0.0047729487224330526
+          },
+          "coverage_cells": {
+            "mean": 67.5,
+            "sd": 15.20560838361259
+          },
+          "one_g_reached": 20
+        },
+        "goal_only": {
+          "default_success_rate": {
+            "mean": 0.09,
+            "sd": 0.199736668746891
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.13999999999999999,
+            "sd": 0.2760625405877977
+          },
+          "default_min_distance": {
+            "mean": 0.37596036876128464,
+            "sd": 0.23456294234157266
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.32468953489059393,
+            "sd": 0.2521567895738092
+          },
+          "heldout_mse_default": {
+            "mean": 0.010380695774150725,
+            "sd": 0.006403544368306978
+          },
+          "coverage_cells": {
+            "mean": 68.65,
+            "sd": 12.448948380866302
+          },
+          "one_g_reached": 20
+        },
+        "random": {
+          "default_success_rate": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "default_min_distance": {
+            "mean": 0.7287598572116102,
+            "sd": 0.016499020915708297
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.6934903028927482,
+            "sd": 0.00530891718461281
+          },
+          "heldout_mse_default": {
+            "mean": 0.002081106875302817,
+            "sd": 0.0004698788123772106
+          },
+          "coverage_cells": {
+            "mean": 55.6,
+            "sd": 8.869818724783856
+          },
+          "one_g_reached": 20
+        }
+      },
+      "ungated": {
+        "full": {
+          "default_success_rate": {
+            "mean": 0.06999999999999999,
+            "sd": 0.14903196407411895
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.09999999999999999,
+            "sd": 0.18918106058538348
+          },
+          "default_min_distance": {
+            "mean": 0.5628180751474327,
+            "sd": 0.26134982059488326
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.5169118360560485,
+            "sd": 0.2542464754465024
+          },
+          "heldout_mse_default": {
+            "mean": 0.01067574158064456,
+            "sd": 0.009300711161639903
+          },
+          "coverage_cells": {
+            "mean": 39.7,
+            "sd": 23.085880852522003
+          },
+          "one_g_reached": 20
+        },
+        "goal_only": {
+          "default_success_rate": {
+            "mean": 0.030000000000000006,
+            "sd": 0.0978720969859186
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.04,
+            "sd": 0.13917047478769184
+          },
+          "default_min_distance": {
+            "mean": 0.5086907913424493,
+            "sd": 0.22700761078258888
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.46459464224756764,
+            "sd": 0.2443418619530316
+          },
+          "heldout_mse_default": {
+            "mean": 0.013568292132655016,
+            "sd": 0.008243358246059294
+          },
+          "coverage_cells": {
+            "mean": 37.55,
+            "sd": 19.21752215803944
+          },
+          "one_g_reached": 20
+        },
+        "random": {
+          "default_success_rate": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "default_min_distance": {
+            "mean": 0.7287598572116102,
+            "sd": 0.016499020915708297
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.6934903028927482,
+            "sd": 0.00530891718461281
+          },
+          "heldout_mse_default": {
+            "mean": 0.0022410078794994448,
+            "sd": 0.00046449496883053704
+          },
+          "coverage_cells": {
+            "mean": 24.35,
+            "sd": 5.1837296063335465
+          },
+          "one_g_reached": 20
+        }
+      }
+    }
+  },
+  "mlp16": {
+    "simple": {
+      "staged": {
+        "full": {
+          "default_success_rate": {
+            "mean": 0.06999999999999999,
+            "sd": 0.23642067769572364
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.06,
+            "sd": 0.1465390194130093
+          },
+          "default_min_distance": {
+            "mean": 0.5133390905867775,
+            "sd": 0.2596648166408172
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.4632957512153717,
+            "sd": 0.2651281043734229
+          },
+          "heldout_mse_default": {
+            "mean": 0.01268921817351075,
+            "sd": 0.01079356922841048
+          },
+          "coverage_cells": {
+            "mean": 75.85,
+            "sd": 17.88641060164186
+          },
+          "one_g_reached": 20
+        },
+        "goal_only": {
+          "default_success_rate": {
+            "mean": 0.24,
+            "sd": 0.42846113869103813
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.02,
+            "sd": 0.06155870112510924
+          },
+          "default_min_distance": {
+            "mean": 0.40809550068394723,
+            "sd": 0.2851155985601288
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.367922170484559,
+            "sd": 0.26501471769969953
+          },
+          "heldout_mse_default": {
+            "mean": 0.017443679080712007,
+            "sd": 0.012000429484711236
+          },
+          "coverage_cells": {
+            "mean": 84.2,
+            "sd": 11.000478458493953
+          },
+          "one_g_reached": 20
+        },
+        "random": {
+          "default_success_rate": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "default_min_distance": {
+            "mean": 0.7319224892062428,
+            "sd": 0.013322584317041539
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.6899801197691489,
+            "sd": 0.008791401594759156
+          },
+          "heldout_mse_default": {
+            "mean": 0.002397102307418021,
+            "sd": 0.002050621306431951
+          },
+          "coverage_cells": {
+            "mean": 80.85,
+            "sd": 10.554495176040048
+          },
+          "one_g_reached": 20
+        }
+      },
+      "ungated": {
+        "full": {
+          "default_success_rate": {
+            "mean": 0.16,
+            "sd": 0.3015748139700207
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.11000000000000001,
+            "sd": 0.2100125309544522
+          },
+          "default_min_distance": {
+            "mean": 0.45464254146193983,
+            "sd": 0.2634292363906191
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.43159302242942976,
+            "sd": 0.2494453262429082
+          },
+          "heldout_mse_default": {
+            "mean": 0.015658021183147276,
+            "sd": 0.012414018676388203
+          },
+          "coverage_cells": {
+            "mean": 51.4,
+            "sd": 26.65648928596246
+          },
+          "one_g_reached": 20
+        },
+        "goal_only": {
+          "default_success_rate": {
+            "mean": 0.09000000000000001,
+            "sd": 0.2100125309544522
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.02,
+            "sd": 0.0894427190999916
+          },
+          "default_min_distance": {
+            "mean": 0.3699430348470784,
+            "sd": 0.24151227740086198
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.30681448085750296,
+            "sd": 0.25783217821103
+          },
+          "heldout_mse_default": {
+            "mean": 0.04586128026649925,
+            "sd": 0.032240836701305335
+          },
+          "coverage_cells": {
+            "mean": 38.35,
+            "sd": 10.883473710171767
+          },
+          "one_g_reached": 20
+        },
+        "random": {
+          "default_success_rate": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "default_min_distance": {
+            "mean": 0.7319224892062428,
+            "sd": 0.013322584317041539
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.6899801197691489,
+            "sd": 0.008791401594759156
+          },
+          "heldout_mse_default": {
+            "mean": 0.002837805069051557,
+            "sd": 0.002954761377138838
+          },
+          "coverage_cells": {
+            "mean": 24.7,
+            "sd": 5.582868532630119
+          },
+          "one_g_reached": 20
+        }
+      }
+    },
+    "nonlinear": {
+      "staged": {
+        "full": {
+          "default_success_rate": {
+            "mean": 0.04,
+            "sd": 0.1046296727561194
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.06999999999999999,
+            "sd": 0.22734161635370634
+          },
+          "default_min_distance": {
+            "mean": 0.6098560534195802,
+            "sd": 0.22556995290880585
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.5786332322764964,
+            "sd": 0.23169236943102917
+          },
+          "heldout_mse_default": {
+            "mean": 0.011479078467161306,
+            "sd": 0.007951844712442964
+          },
+          "coverage_cells": {
+            "mean": 81.05,
+            "sd": 10.174658923547577
+          },
+          "one_g_reached": 20
+        },
+        "goal_only": {
+          "default_success_rate": {
+            "mean": 0.05,
+            "sd": 0.12773327473170104
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.1,
+            "sd": 0.2294157338705618
+          },
+          "default_min_distance": {
+            "mean": 0.45859527105471376,
+            "sd": 0.23948530366796705
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.4297882755567045,
+            "sd": 0.2904132988945754
+          },
+          "heldout_mse_default": {
+            "mean": 0.01515303035649782,
+            "sd": 0.007921228549019249
+          },
+          "coverage_cells": {
+            "mean": 85.65,
+            "sd": 8.349440573759228
+          },
+          "one_g_reached": 20
+        },
+        "random": {
+          "default_success_rate": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "default_min_distance": {
+            "mean": 0.7287598572116102,
+            "sd": 0.016499020915708297
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.6934903028927482,
+            "sd": 0.00530891718461281
+          },
+          "heldout_mse_default": {
+            "mean": 0.0027598508179462414,
+            "sd": 0.001778700432399334
+          },
+          "coverage_cells": {
+            "mean": 77.15,
+            "sd": 11.757528383304484
+          },
+          "one_g_reached": 20
+        }
+      },
+      "ungated": {
+        "full": {
+          "default_success_rate": {
+            "mean": 0.05,
+            "sd": 0.14327007988227577
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.08,
+            "sd": 0.16415653633362465
+          },
+          "default_min_distance": {
+            "mean": 0.5294631801644917,
+            "sd": 0.23879844119966256
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.4635564906958634,
+            "sd": 0.24374320749464445
+          },
+          "heldout_mse_default": {
+            "mean": 0.017032790251527742,
+            "sd": 0.014128436435675002
+          },
+          "coverage_cells": {
+            "mean": 40.05,
+            "sd": 23.4867823970935
+          },
+          "one_g_reached": 20
+        },
+        "goal_only": {
+          "default_success_rate": {
+            "mean": 0.030000000000000006,
+            "sd": 0.0978720969859186
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.04,
+            "sd": 0.13917047478769184
+          },
+          "default_min_distance": {
+            "mean": 0.5086907913424493,
+            "sd": 0.22700761078258888
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.46459464224756764,
+            "sd": 0.2443418619530316
+          },
+          "heldout_mse_default": {
+            "mean": 0.030429187988113404,
+            "sd": 0.018024724927080495
+          },
+          "coverage_cells": {
+            "mean": 37.55,
+            "sd": 19.21752215803944
+          },
+          "one_g_reached": 20
+        },
+        "random": {
+          "default_success_rate": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "default_min_distance": {
+            "mean": 0.7287598572116102,
+            "sd": 0.016499020915708297
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.6934903028927482,
+            "sd": 0.00530891718461281
+          },
+          "heldout_mse_default": {
+            "mean": 0.0032398487702215407,
+            "sd": 0.00285080423108111
+          },
+          "coverage_cells": {
+            "mean": 24.35,
+            "sd": 5.1837296063335465
+          },
+          "one_g_reached": 20
+        }
+      }
+    }
+  },
+  "mlp64": {
+    "simple": {
+      "staged": {
+        "full": {
+          "default_success_rate": {
+            "mean": 0.16,
+            "sd": 0.33466401061363016
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.07,
+            "sd": 0.1866604008973459
+          },
+          "default_min_distance": {
+            "mean": 0.5237002062459197,
+            "sd": 0.27602428979325216
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.49878770746955964,
+            "sd": 0.25856982694308506
+          },
+          "heldout_mse_default": {
+            "mean": 0.012949927378772064,
+            "sd": 0.012267305923471779
+          },
+          "coverage_cells": {
+            "mean": 81.15,
+            "sd": 14.313317317504666
+          },
+          "one_g_reached": 20
+        },
+        "goal_only": {
+          "default_success_rate": {
+            "mean": 0.16999999999999998,
+            "sd": 0.32622239750142684
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.08,
+            "sd": 0.13611140947574413
+          },
+          "default_min_distance": {
+            "mean": 0.3909807452446192,
+            "sd": 0.2671765518228315
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.3354371514315276,
+            "sd": 0.25479406260915477
+          },
+          "heldout_mse_default": {
+            "mean": 0.01315947225610202,
+            "sd": 0.009682583414579142
+          },
+          "coverage_cells": {
+            "mean": 87.9,
+            "sd": 8.232797056190627
+          },
+          "one_g_reached": 20
+        },
+        "random": {
+          "default_success_rate": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "default_min_distance": {
+            "mean": 0.7319224892062428,
+            "sd": 0.013322584317041539
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.6899801197691489,
+            "sd": 0.008791401594759156
+          },
+          "heldout_mse_default": {
+            "mean": 0.002611769981341029,
+            "sd": 0.0034673166591747346
+          },
+          "coverage_cells": {
+            "mean": 86.85,
+            "sd": 5.958408477013587
+          },
+          "one_g_reached": 20
+        }
+      },
+      "ungated": {
+        "full": {
+          "default_success_rate": {
+            "mean": 0.13,
+            "sd": 0.32622239750142684
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "default_min_distance": {
+            "mean": 0.6030017852961257,
+            "sd": 0.24479769134751664
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.5976559025675706,
+            "sd": 0.2363188408876553
+          },
+          "heldout_mse_default": {
+            "mean": 0.01632891525352795,
+            "sd": 0.016344412993632686
+          },
+          "coverage_cells": {
+            "mean": 41.75,
+            "sd": 22.34390297150433
+          },
+          "one_g_reached": 20
+        },
+        "goal_only": {
+          "default_success_rate": {
+            "mean": 0.09000000000000001,
+            "sd": 0.2100125309544522
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.02,
+            "sd": 0.0894427190999916
+          },
+          "default_min_distance": {
+            "mean": 0.3699430348470784,
+            "sd": 0.24151227740086198
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.30681448085750296,
+            "sd": 0.25783217821103
+          },
+          "heldout_mse_default": {
+            "mean": 0.04834662890020898,
+            "sd": 0.027365504963080677
+          },
+          "coverage_cells": {
+            "mean": 38.35,
+            "sd": 10.883473710171767
+          },
+          "one_g_reached": 20
+        },
+        "random": {
+          "default_success_rate": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "default_min_distance": {
+            "mean": 0.7319224892062428,
+            "sd": 0.013322584317041539
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.6899801197691489,
+            "sd": 0.008791401594759156
+          },
+          "heldout_mse_default": {
+            "mean": 0.002651114971560639,
+            "sd": 0.0025455524384058264
+          },
+          "coverage_cells": {
+            "mean": 24.7,
+            "sd": 5.582868532630119
+          },
+          "one_g_reached": 20
+        }
+      }
+    },
+    "nonlinear": {
+      "staged": {
+        "full": {
+          "default_success_rate": {
+            "mean": 0.06,
+            "sd": 0.22571523745873392
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.04,
+            "sd": 0.1231174022502185
+          },
+          "default_min_distance": {
+            "mean": 0.5904671542787493,
+            "sd": 0.23422590080163397
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.5751719088163688,
+            "sd": 0.2451888738152836
+          },
+          "heldout_mse_default": {
+            "mean": 0.009626189747242338,
+            "sd": 0.008074027346550211
+          },
+          "coverage_cells": {
+            "mean": 84.15,
+            "sd": 11.169860763397377
+          },
+          "one_g_reached": 20
+        },
+        "goal_only": {
+          "default_success_rate": {
+            "mean": 0.030000000000000006,
+            "sd": 0.09787209698591859
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.05,
+            "sd": 0.15727950313140984
+          },
+          "default_min_distance": {
+            "mean": 0.5486482531854469,
+            "sd": 0.22476871112518332
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.5241510206979498,
+            "sd": 0.2188931777384062
+          },
+          "heldout_mse_default": {
+            "mean": 0.013936556013379902,
+            "sd": 0.011332069483907494
+          },
+          "coverage_cells": {
+            "mean": 88.7,
+            "sd": 6.2078049345371
+          },
+          "one_g_reached": 20
+        },
+        "random": {
+          "default_success_rate": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "default_min_distance": {
+            "mean": 0.7287598572116102,
+            "sd": 0.016499020915708297
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.6934903028927482,
+            "sd": 0.00530891718461281
+          },
+          "heldout_mse_default": {
+            "mean": 0.0028447411362419054,
+            "sd": 0.0025223977575820522
+          },
+          "coverage_cells": {
+            "mean": 84.75,
+            "sd": 8.283623666767557
+          },
+          "one_g_reached": 20
+        }
+      },
+      "ungated": {
+        "full": {
+          "default_success_rate": {
+            "mean": 0.05,
+            "sd": 0.14327007988227577
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.07999999999999999,
+            "sd": 0.17651599003161755
+          },
+          "default_min_distance": {
+            "mean": 0.5544366095052911,
+            "sd": 0.22047624097759114
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.49199889543085995,
+            "sd": 0.26830063907459034
+          },
+          "heldout_mse_default": {
+            "mean": 0.01686645555195595,
+            "sd": 0.014867952640709718
+          },
+          "coverage_cells": {
+            "mean": 44.05,
+            "sd": 20.55666110508887
+          },
+          "one_g_reached": 20
+        },
+        "goal_only": {
+          "default_success_rate": {
+            "mean": 0.030000000000000006,
+            "sd": 0.0978720969859186
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.04,
+            "sd": 0.13917047478769184
+          },
+          "default_min_distance": {
+            "mean": 0.5086907913424493,
+            "sd": 0.22700761078258888
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.46459464224756764,
+            "sd": 0.2443418619530316
+          },
+          "heldout_mse_default": {
+            "mean": 0.03200289615204581,
+            "sd": 0.019308311100000346
+          },
+          "coverage_cells": {
+            "mean": 37.55,
+            "sd": 19.21752215803944
+          },
+          "one_g_reached": 20
+        },
+        "random": {
+          "default_success_rate": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "heldout_target_success_rate": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "default_min_distance": {
+            "mean": 0.7287598572116102,
+            "sd": 0.016499020915708297
+          },
+          "heldout_target_min_distance": {
+            "mean": 0.6934903028927482,
+            "sd": 0.00530891718461281
+          },
+          "heldout_mse_default": {
+            "mean": 0.003002062749370417,
+            "sd": 0.0023831498904061934
+          },
+          "coverage_cells": {
+            "mean": 24.35,
+            "sd": 5.1837296063335465
+          },
+          "one_g_reached": 20
+        }
+      }
+    }
+  }
+}
