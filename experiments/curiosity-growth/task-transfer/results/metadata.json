@@ -1,0 +1,117 @@
+{
+  "task_families": [
+    "reach",
+    "waypoint",
+    "avoidance"
+  ],
+  "dynamics_families": [
+    "nominal",
+    "rotated"
+  ],
+  "leave_one_task_family_out": true,
+  "source_task_training_dynamics": "nominal",
+  "heldout_goal_region": [
+    0.76,
+    0.94
+  ],
+  "test_seeds": [
+    3000,
+    3001,
+    3002,
+    3003,
+    3004,
+    3005,
+    3006,
+    3007,
+    3008,
+    3009,
+    3010,
+    3011,
+    3012,
+    3013,
+    3014,
+    3015,
+    3016,
+    3017,
+    3018,
+    3019
+  ],
+  "validation_seeds": [
+    2000,
+    2001,
+    2002,
+    2003
+  ],
+  "pretrain_episodes": 50,
+  "adaptation_episodes": 10,
+  "evaluation": "10 episodes per checkpoint; 100 steps per episode; checkpoints at zero, five, and ten adaptation episodes",
+  "epsilon_random_action_fraction": 0.2,
+  "model": {
+    "hidden_size": 64,
+    "learning_rate": 0.003
+  },
+  "selected_settings": {
+    "reach": {
+      "full": {
+        "eta": 1.0,
+        "beta": 2.0,
+        "actor_learning_rate": 10.0,
+        "mean_source_success_rate": 0.225,
+        "mean_source_min_goal_distance": 0.11191646322720339,
+        "validation_rows": 4
+      },
+      "goal_only": {
+        "eta": 0.0,
+        "beta": 0.5,
+        "actor_learning_rate": 10.0,
+        "mean_source_success_rate": 0.125,
+        "mean_source_min_goal_distance": 0.25849040881003416,
+        "validation_rows": 4
+      }
+    },
+    "waypoint": {
+      "full": {
+        "eta": 0.1,
+        "beta": 2.0,
+        "actor_learning_rate": 5.0,
+        "mean_source_success_rate": 0.2875,
+        "mean_source_min_goal_distance": 0.16780670906916575,
+        "validation_rows": 4
+      },
+      "goal_only": {
+        "eta": 0.0,
+        "beta": 0.5,
+        "actor_learning_rate": 10.0,
+        "mean_source_success_rate": 0.25,
+        "mean_source_min_goal_distance": 0.21674247777725333,
+        "validation_rows": 4
+      }
+    },
+    "avoidance": {
+      "full": {
+        "eta": 0.1,
+        "beta": 0.5,
+        "actor_learning_rate": 20.0,
+        "mean_source_success_rate": 0.2625,
+        "mean_source_min_goal_distance": 0.3743120705739347,
+        "validation_rows": 4
+      },
+      "goal_only": {
+        "eta": 0.0,
+        "beta": 0.5,
+        "actor_learning_rate": 10.0,
+        "mean_source_success_rate": 0.27499999999999997,
+        "mean_source_min_goal_distance": 0.21673425131478707,
+        "validation_rows": 4
+      }
+    }
+  },
+  "compute_fairness": "curiosity and goal-only are matched for model size, environment interactions, model updates, and action-mixture probability within each fold/dynamics/seed; capacity scaling is not tested here",
+  "limitations": [
+    "Only three hand-designed task families and one synthetic physics shift are tested.",
+    "This probes transfer and adaptation, not general intelligence.",
+    "Uniform-random action injection matches exogenous exploration, not total action entropy or state coverage.",
+    "Evaluation episodes share a trained policy; the independent unit is the training seed.",
+    "Condition-wise contrasts are exploratory and are not corrected for multiple comparisons."
+  ]
+}
